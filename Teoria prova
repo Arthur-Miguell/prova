@@ -1,0 +1,16 @@
+1. Modelo de programação q organiza o código.
+VANTAGENS: Organização e reutilização de códigos
+
+2. C# é um molde para criar objetos
+
+3. É uma instância da classe
+Classe = modelo, Objeto = é algo criado a partir do modelo
+
+4. É quando uma classe herda a característica de outra
+VANTAGEM: Da pra reaproveitar os código
+
+5. É uma classe que não pode ser instanciada. Usada como base para outras classes
+
+6. Define apenas contratos. Serve pra padronizar comportamentos
+
+7. Interface define os métodos e a classe abstrata...(n lembro)

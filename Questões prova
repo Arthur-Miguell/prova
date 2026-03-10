@@ -1,0 +1,14 @@
+QUESTÃO 1. 
+Classe abstrata não pode ser instanciada. Serve só como uma base pra herança.
+
+QUESTÃO 2. 
+O símbolo de mais(+), representa um atributo publico(public), e o de menos(-) representa um atributo privado(private).
+
+QUESTÃO 3. 
+Gerente e Desenvolvedor pegam os atributos e métodos do Funcionário.
+
+QUESTÃO 4. 
+Obriga as subclasses a implementarem o método.
+
+QUESTÃO 5. 
+Se for private n pode acessar.
